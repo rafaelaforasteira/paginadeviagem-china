@@ -1,3 +1,3 @@
-# Créditos das fotos
+# Créditos das imagens
 
-A preencher quando as fotos forem definidas.
+Todas as fotos em `assets/img/` foram geradas com IA no Higgsfield (modelos Nano Banana e Seedream), em dezembro de 2026. Não são fotos reais dos locais.
